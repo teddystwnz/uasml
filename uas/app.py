@@ -21,7 +21,7 @@ from sklearn.tree import DecisionTreeClassifier
 import pickle
 
 st.set_page_config(page_title="Prediksi Churn Nasabah Bank", page_icon="🏦", layout="wide")
-DATA_PATH = os.path.join("data", "Bank_Customer_Churn_Prediction.csv")
+DATA_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "Bank_Customer_Churn_Prediction.csv")
 TARGET = "churn"
 DROP = ["customer_id"]
 
